@@ -1,6 +1,6 @@
 {
   "name": "stormap-mcp",
-  "version": "1.9.0",
+  "version": "1.10.1",
   "description": "Stormap MCP server over stdio: vendor security profiles, company pricing and terms change history, package safety checks, x402 payment checks and AI shopping readiness audits.",
   "license": "MIT",
   "author": "boriskendev",
