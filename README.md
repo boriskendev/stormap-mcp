@@ -15,6 +15,7 @@ Everything is built from the target's own public website, respects `robots.txt`,
 - **MCP endpoint:** `https://stormap.ai/mcp` (Streamable HTTP, no install)
 - **Docs, API keys and plans:** https://stormap.ai/developers
 - **Official MCP Registry:** `io.github.boriskendev/stormap`
+- **Glama:** [![Stormap MCP connector](https://glama.ai/mcp/connectors/io.github.boriskendev/stormap/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.boriskendev/stormap)
 
 ## Connect
 
